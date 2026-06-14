@@ -1,0 +1,619 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- 1. TAMBAHKAN LINK GOOGLE FONTS INI (POPPINS) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,400;1,600&family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- link bootstrap -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    />
+
+    <!-- file css sumber bootsrap -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- link cdn icons bootstrap -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+
+    <!-- link font FOOTER -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Syne:wght@800&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>Portofolio Ilham</title>
+  </head>
+
+  <body
+    data-bs-spy="scroll"
+    data-bs-target="#navbarNav"
+    data-bs-smooth-scroll="true"
+  >
+    <!-- NAVIGASI (NAVBAR) -->
+    <nav
+      class="navbar navbar-expand-lg navbar-light sticky-top py-3 border-editorial"
+      style="
+        background-color: rgba(252, 251, 247, 0.3);
+        backdrop-filter: blur(8px);
+        -webkit-backdrop-filter: blur(8px);
+      "
+    >
+      <div class="container">
+        <a
+          class="navbar-brand brand-aesthetic fs-2 fw-semibold text-dark"
+          href="#"
+          >Arifin Ilham.</a
+        >
+        <button
+          class="navbar-toggler border-0"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div
+          class="collapse navbar-collapse justify-content-end"
+          id="navbarNav"
+        >
+          <ul class="navbar-nav gap-3">
+            <li class="nav-item">
+              <a
+                class="nav-link text-dark small text-uppercase tracking-wider"
+                href="#home"
+                >Home</a
+              >
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link text-dark small text-uppercase tracking-wider"
+                href="#about"
+                >About</a
+              >
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link text-dark small text-uppercase tracking-wider"
+                href="#services"
+                >Services</a
+              >
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link text-dark small text-uppercase tracking-wider"
+                href="#experience"
+                >Experience</a
+              >
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link text-dark small text-uppercase tracking-wider"
+                href="#projects"
+                >Projects</a
+              >
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link text-dark small text-uppercase tracking-wider"
+                href="#contact"
+                >Contact</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- HERO SECTION (PEMBUKA) -->
+    <section
+      id="home"
+      class="py-5 d-flex align-items-center"
+      style="min-height: 80vh"
+    >
+      <div class="container py-5">
+        <div class="row align-items-center g-5">
+          <div class="col-md-7">
+            <h1 class="display-2 brand-aesthetic mb-4" style="line-height: 1.1">
+              Mohammad Arifin Ilham — Crafting clean digital experiences.
+            </h1>
+            <p
+              class="lead text-muted fs-4 fw-light mb-5"
+              style="max-width: 600px"
+            >
+              Saya seorang pelajar dan web developer pemula yang fokus pada
+              pembuatan antarmuka web yang minimalis, fungsional, dan nyaman
+              dipandang.
+            </p>
+            <a
+              href="#projects"
+              class="btn btn-dark btn-lg px-5 py-3 rounded-0 tracking-wider text-uppercase small"
+              >Lihat Projek Saya &rarr;</a
+            >
+          </div>
+          <div class="col-md-5 text-center text-md-start">
+            <div
+              class="waifu-frame"
+              data-aos="fade-left"
+              data-aos-duration="1500"
+              data-aos-delay="200"
+            >
+              <img
+                src="rika_cihuy.png"
+                alt="Waifu Rikka Takanashi"
+                class="img-fluid waifu-img"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT & SKILLS SECTION -->
+    <section id="about" class="py-5" style="background-color: #fafafa">
+      <div class="container py-5">
+        <div class="row align-items-center">
+          <!-- Kolom Kiri: Cerita Singkat -->
+          <div class="col-md-6 mb-4 mb-md-0">
+            <h2 class="fw-bold mb-3 brand-aesthetic fs-1">Tentang Saya</h2>
+            <p class="text-muted lh-lg">
+              Halo! Saya adalah seorang mahasiswa Teknik Informatika yang
+              memiliki ketertarikan mendalam di dunia Artificial Intelligence
+              (AI) dan Machine Learning. Perjalanan saya di dunia teknologi
+              dimulai dari rasa penasaran bagaimana baris kode dapat diubah
+              menjadi sebuah sistem yang mampu berpikir, belajar, dan mengambil
+              keputusan layaknya manusia. Melalui perkuliahan dan berbagai
+              proyek mandiri, saya fokus mendalami bagaimana data mentah dapat
+              diolah menjadi informasi berharga menggunakan algoritma cerdas.
+              Saya tidak hanya mempelajari teori di kelas, tetapi juga aktif
+              mengeksplorasi implementasi praktis mulai dari pembersihan data
+              (data preprocessing), perancangan model, hingga proses deployment
+              sederhana.
+            </p>
+
+            <div class="row pt-2">
+              <div class="col-6">
+                <span class="text-muted small text-uppercase d-block mb-1"
+                  >Lokasi</span
+                >
+                <p class="small text-dark">Batang, Indonesia</p>
+              </div>
+              <div class="col-6">
+                <span class="text-muted small text-uppercase d-block mb-1"
+                  >Status</span
+                >
+                <p class="small text-dark">Pelajar / Freelancer Pemula</p>
+              </div>
+            </div>
+          </div>
+          <!-- Kolom Kanan: Keahlian (Biar ga kaku, kita pake Badge, bukan Progress Bar biasa) -->
+          <div class="col-md-6">
+            <h4
+              class="fw-bold mb-3 small text-uppercase tracking-wider text-secondary"
+            >
+              Teknologi yang Digunakan
+            </h4>
+            <div class="d-flex flex-wrap gap-2">
+              <span
+                class="badge bg-dark text-white px-3 py-2 rounded-pill fw-normal"
+                >HTML5</span
+              >
+              <span
+                class="badge bg-dark text-white px-3 py-2 rounded-pill fw-normal"
+                >CSS3</span
+              >
+              <span
+                class="badge bg-dark text-white px-3 py-2 rounded-pill fw-normal"
+                >Bootstrap 5</span
+              >
+              <span
+                class="badge bg-secondary text-white px-3 py-2 rounded-pill fw-normal"
+                >JavaScript</span
+              >
+              <span
+                class="badge bg-light text-dark border px-3 py-2 rounded-pill fw-normal"
+                >UI Design</span
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="py-5 border-top border-editorial">
+      <div class="container py-5">
+        <div class="mb-5" data-aos="fade-up">
+          <span class="text-muted small text-uppercase tracking-wider"
+            >02 / Layanan</span
+          >
+          <h2 class="display-5 brand-aesthetic mt-2">
+            Apa Yang Bisa Saya Kerjakan
+          </h2>
+        </div>
+
+        <div class="row g-5">
+          <div class="col-md-4">
+            <div class="border-top border-dark pt-4">
+              <span class="text-muted small">01 /</span>
+              <h4 class="fw-normal brand-aesthetic my-3">Web Development</h4>
+              <p class="text-muted small lh-lg">
+                Mengubah desain visual menjadi kode HTML, CSS, dan Bootstrap
+                yang responsif, rapi, dan bisa diakses dengan lancar di komputer
+                maupun HP.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="border-top border-dark pt-4">
+              <span class="text-muted small">02 /</span>
+              <h4 class="fw-normal brand-aesthetic my-3">UI/UX Design</h4>
+              <p class="text-muted small lh-lg">
+                Membuat konsep tata letak aplikasi atau website yang minimalis,
+                mementingkan kenyamanan pengguna, dan fokus pada estetika
+                modern.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="border-top border-dark pt-4">
+              <span class="text-muted small">03 /</span>
+              <h4 class="fw-normal brand-aesthetic my-3">Responsive Layout</h4>
+              <p class="text-muted small lh-lg">
+                Memastikan seluruh elemen website otomatis menyesuaikan ukuran
+                layar dengan presisi agar tidak berantakan saat dibuka di
+                perangkat apa pun.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section
+      id="experience"
+      class="py-5 border-top border-editorial"
+      style="background-color: #f6f5f0"
+    >
+      <div class="container py-5">
+        <div class="row">
+          <div class="col-md-4 mb-5 mb-md-0">
+            <span class="text-muted small text-uppercase tracking-wider"
+              >03 / Perjalanan</span
+            >
+            <h2 class="display-5 brand-aesthetic mt-2">Edukasi & Pengalaman</h2>
+          </div>
+
+          <div class="col-md-8">
+            <div class="row border-bottom border-editorial pb-4 mb-4">
+              <div class="col-sm-3 text-muted small mb-2 mb-sm-0">
+                2024 — Sekarang
+              </div>
+              <div class="col-sm-9">
+                <h5 class="fw-normal brand-aesthetic mb-1">
+                  Fokus Belajar Front-End Web
+                </h5>
+                <p class="text-muted small mb-0">
+                  Mulai mendalami ekosistem pembuatan web modern, berfokus pada
+                  HTML5, CSS3, JavaScript dasar, serta framework CSS seperti
+                  Bootstrap 5.
+                </p>
+              </div>
+            </div>
+
+            <div class="row border-bottom border-editorial pb-4 mb-4">
+              <div class="col-sm-3 text-muted small mb-2 mb-sm-0">
+                2023 — 2024
+              </div>
+              <div class="col-sm-9">
+                <h5 class="fw-normal brand-aesthetic mb-1">
+                  Eksplorasi UI/UX & Desain Grafis
+                </h5>
+                <p class="text-muted small mb-0">
+                  Mempelajari teori warna, tipografi, dan komposisi ruang kosong
+                  (*whitespace*) untuk menciptakan desain antarmuka digital yang
+                  bersih.
+                </p>
+              </div>
+            </div>
+
+            <div class="row border-bottom border-editorial pb-4">
+              <div class="col-sm-3 text-muted small mb-2 mb-sm-0">
+                Pendidikan
+              </div>
+              <div class="col-sm-9">
+                <h5 class="fw-normal brand-aesthetic mb-1">Pelajar Menengah</h5>
+                <p class="text-muted small mb-0">
+                  Aktif mengembangkan hobi dan keahlian di bidang teknologi
+                  informasi dan pemrograman web melalui tugas sekolah maupun
+                  projek mandiri.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRACK TEXT GERAK (SCROLL MARQUEE) -->
+    <div
+      class="marquee-wrapper border-top border-bottom border-editorial py-4 overflow-hidden"
+    >
+      <!-- Baris 1: Gerak Kanan ke Kiri -->
+      <div class="marquee-track marquee-left mb-3">
+        <div class="marquee-content brand-aesthetic">
+          CRAFTING DIGITAL EXPERIENCES &bull; MOHAMMAD ARIFIN ILHAM &bull;
+          FRONT-END DEVELOPER &bull; BUKAN VEGAN &bull;&nbsp;
+        </div>
+        <!-- Copy teks di bawah untuk efek infinite tanpa putus -->
+        <div class="marquee-content brand-aesthetic" aria-hidden="true">
+          CRAFTING DIGITAL EXPERIENCES &bull; MOHAMMAD ARIFIN ILHAM &bull;
+          FRONT-END DEVELOPER &bull; BUKAN VEGAN &bull;&nbsp;
+        </div>
+      </div>
+
+      <!-- Baris 2: Gerak Kiri ke Kanan (Kebalikannya) -->
+      <div class="marquee-track marquee-right">
+        <div class="marquee-content brand-aesthetic">
+          MINIMALIST DESIGN &bull; CLEAN CODE &bull; BOOTSTRAP EXPERT &bull;
+          RESPONSIVE LAYOUT &bull;&nbsp;
+        </div>
+        <div class="marquee-content brand-aesthetic" aria-hidden="true">
+          MINIMALIST DESIGN &bull; CLEAN CODE &bull; BOOTSTRAP EXPERT &bull;
+          RESPONSIVE LAYOUT &bull;&nbsp;
+        </div>
+      </div>
+    </div>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="py-5 bg-white">
+      <div class="container py-5">
+        <!-- Judul Bagian -->
+        <div class="mb-5">
+          <h2 class="fw-bold brand-aesthetic fs-1 mb-2">Projek Pilihan</h2>
+          <p class="text-muted">
+            Beberapa tugas dan karya terbaik yang pernah saya kerjakan.
+          </p>
+        </div>
+
+        <!-- Grid Kartu Projek (Anti-Kaku) -->
+        <div class="row row-cols-1 row-cols-md-3 g-4">
+          <!-- KARTU PROJEK 1 -->
+          <div class="col">
+            <!-- Pastikan ada class 'card-aesthetic' di bawah ini -->
+            <div
+              class="card h-100 border-0 shadow-sm overflow-hidden card-aesthetic"
+              style="border-radius: 15px"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?w=500&auto=format&fit=crop&q=60"
+                class="card-img-top"
+                alt="Projek 1"
+                style="height: 200px; object-fit: cover"
+              />
+              <div class="card-body p-4">
+                <h5 class="card-title fw-bold">E-Commerce Redesign</h5>
+                <p class="card-text text-muted small">
+                  Mengubah tampilan web jual beli konvensional menjadi lebih
+                  minimalis.
+                </p>
+                <a href="#" class="text-dark fw-bold text-decoration-none small"
+                  >Lihat Detail &rarr;</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- KARTU PROJEK 2 -->
+          <div class="col">
+            <!-- Pastikan ada class 'card-aesthetic' di bawah ini -->
+            <div
+              class="card h-100 border-0 shadow-sm overflow-hidden card-aesthetic"
+              style="border-radius: 15px"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1531403009284-440f080d1e12?w=500&auto=format&fit=crop&q=60"
+                class="card-img-top"
+                alt="Projek 2"
+                style="height: 200px; object-fit: cover"
+              />
+              <div class="card-body p-4">
+                <h5 class="card-title fw-bold">Aplikasi Pencatatan Tugas</h5>
+                <p class="card-text text-muted small">
+                  Aplikasi berbasis web untuk membantu siswa menyusun jadwal
+                  tugas sekolah.
+                </p>
+                <a href="#" class="text-dark fw-bold text-decoration-none small"
+                  >Lihat Detail &rarr;</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- KARTU PROJEK 3 -->
+          <div class="col">
+            <!-- Pastikan ada class 'card-aesthetic' di bawah ini -->
+            <div
+              class="card h-100 border-0 shadow-sm overflow-hidden card-aesthetic"
+              style="border-radius: 15px"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=500&auto=format&fit=crop&q=60"
+                class="card-img-top"
+                alt="Projek 3"
+                style="height: 200px; object-fit: cover"
+              />
+              <div class="card-body p-4">
+                <h5 class="card-title fw-bold">E-Learning Interface</h5>
+                <p class="card-text text-muted small">
+                  Desain antarmuka platform belajar online interaktif dengan
+                  konsep dark mode.
+                </p>
+                <a href="#" class="text-dark fw-bold text-decoration-none small"
+                  >Lihat Detail &rarr;</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT & FOOTER SECTION -->
+    <section
+      id="contact"
+      class="py-5 border-top border-editorial"
+      style="background-color: #fcfbf7"
+    >
+      <div class="container py-5">
+        <div class="row g-5">
+          <div class="col-md-6">
+            <h2 class="display-4 brand-aesthetic mb-4">Mari Bekerja Sama</h2>
+            <p class="text-muted fs-5 fw-light mb-4">
+              Punya projek menarik atau sekadar ingin menyapa? Silakan kirimkan
+              pesan kapan saja.
+            </p>
+            <div class="mb-2">
+              <span class="text-muted small text-uppercase">Email:</span>
+              <br /><strong class="fs-5 fw-normal"
+                >finlikeanime@gmail.com</strong
+              >
+            </div>
+          </div>
+
+          <div class="col-md-5 offset-md-1">
+            <form>
+              <div class="mb-4">
+                <input
+                  type="text"
+                  class="form-control input-aesthetic py-3"
+                  placeholder="Nama Lengkap Anda"
+                  required
+                />
+              </div>
+              <div class="mb-4">
+                <input
+                  type="email"
+                  class="form-control input-aesthetic py-3"
+                  placeholder="Alamat Email Anda"
+                  required
+                />
+              </div>
+              <div class="mb-4">
+                <textarea
+                  class="form-control input-aesthetic py-3"
+                  rows="4"
+                  placeholder="Ceritakan projek atau pesan Anda..."
+                  required
+                ></textarea>
+              </div>
+              <button
+                type="submit"
+                class="btn btn-dark w-100 py-3 rounded-0 text-uppercase tracking-wider small fw-bold"
+              >
+                Kirim Pesan &rarr;
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER RAKSASA ALA TENZTAN (DITARUH DI BAWAH SECTION CONTACT) -->
+    <footer
+      class="pt-5 pb-3 border-top border-editorial"
+      style="background-color: #fcfbf7"
+    >
+      <div class="container-fluid px-4">
+        <!-- Bagian Atas: Informasi & Sosmed -->
+        <div class="row g-4 mb-5 small text-uppercase tracking-wider">
+          <div class="col-md-4">
+            <span class="text-muted d-block mb-2">Status</span>
+            <p class="text-dark mb-0">
+              Tersedia untuk projek freelance<br />dan kolaborasi digital.
+            </p>
+          </div>
+          <div class="col-md-4">
+            <span class="text-muted d-block mb-2">Socials</span>
+            <div class="d-flex flex-column gap-1">
+              <a href="#" class="text-dark text-decoration-none"
+                >LinkedIn &rarr;</a
+              >
+              <a
+                href="https://github.com"
+                target="_blank"
+                class="text-dark text-decoration-none"
+                >GitHub &rarr;</a
+              >
+              <a href="#" class="text-dark text-decoration-none"
+                >Instagram &rarr;</a
+              >
+            </div>
+          </div>
+          <div class="col-md-4 text-md-end">
+            <span class="text-muted d-block mb-2">Navigasi</span>
+            <a
+              href="#home"
+              class="btn btn-outline-dark btn-sm rounded-circle px-2 py-1"
+              style="font-size: 0.75rem"
+            >
+              <i class="bi bi-arrow-up"></i> Ke Atas
+            </a>
+          </div>
+        </div>
+
+        <!-- Bagian Tengah: NAMA RAKSASA KAMU -->
+        <div class="row">
+          <div class="col-12 text-center overflow-hidden">
+            <h1 class="giant-footer-text">ARIFIN</h1>
+          </div>
+        </div>
+
+        <!-- Bagian Bawah: Copyright Tipis -->
+        <div
+          class="row pt-4 border-top border-editorial small text-muted text-uppercase tracking-wider"
+          style="font-size: 0.7rem"
+        >
+          <div class="col-6">
+            &copy; 2026 ARIFIN ILHAM. ALL RIGHTS RESERVED.
+          </div>
+          <div class="col-6 text-end">DESIGNED & ENGINEERED BY ME.</div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.34/dist/lenis.min.js"></script>
+    <script>
+      // Inisialisasi Lenis Scroll
+      const lenis = new Lenis({
+        duration: 1.8, // Mengatur durasi scroll (makin besar angkanya, makin lambat & berat)
+        easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)), // Rumus pergerakan halus (inertia)
+        direction: "vertical",
+        gestureDirection: "vertical",
+        smooth0w: true,
+        mouseMultiplier: 0.9, // Mengatur sensitivitas roda mouse (agak diperberat dikit)
+      });
+
+      // Jalankan fungsi scroll secara terus menerus
+      function raf(time) {
+        lenis.raf(time);
+        requestAnimationFrame(raf);
+      }
+      requestAnimationFrame(raf);
+    </script>
+  </body>
+</html>

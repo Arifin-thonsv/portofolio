@@ -1,0 +1,196 @@
+html {
+    scroll-behavior: auto !important; /* Diatur penuh oleh Lenis agar smooth premium */
+    scroll-padding-top: 90px;         /* Biar pas nge-klik menu navbar gak kemakan */
+    height: auto;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    background-color: #fcfbf7 !important; /* Warna putih gading khas web premium */
+    color: #1a1a1a;
+}
+
+/* Judul Utama ala Majalah Fashion/Desain */
+.brand-aesthetic {
+    font-family: 'Playfair Display', serif;
+    font-style: normal;
+    font-weight: 400;
+    letter-spacing: -1px;
+}
+
+/* Garis Border Tipis Estetik */
+.border-editorial {
+    border-bottom: 1px solid #e5e2da !important;
+}
+
+/* Efek Hover Kartu Projek Minimalis (Tanpa Bayangan Kaku) */
+.card-aesthetic {
+    background-color: transparent !important;
+    transition: all 0.4s ease;
+}
+
+.card-aesthetic img {
+    filter: grayscale(20%); /* Bikin foto agak redup estetik */
+    transition: all 0.5s ease;
+}
+
+.card-aesthetic:hover img {
+    filter: grayscale(0%);
+    transform: scale(1.02); /* Fotonya sedikit membesar halus */
+}
+
+/* Form Input yang Super Tipis dan Minimalis */
+.input-aesthetic {
+    background-color: transparent !important;
+    border: none !important;
+    border-bottom: 1px solid #e5e2da !important; /* Cuma garis bawah doang! */
+    border-radius: 0 !important;
+    color: #1a1a1a !important;
+    padding-left: 0 !important;
+}
+
+.input-aesthetic::placeholder {
+    color: #999487 !important;
+}
+
+.input-aesthetic:focus {
+    border-bottom-color: #1a1a1a !important;
+    box-shadow: none !important;
+}
+
+/* Efek saat kursor mouse menyentuh menu navbar */
+.navbar-nav .nav-link {
+    transition: color 0.3s ease;
+    position: relative;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #000000 !important; /* Warna teks jadi hitam pekat saat disentuh */
+}
+
+/* Membuat garis bawah tipis yang elegan hanya pada menu yang aktif */
+.navbar-nav .nav-link.active::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 8px;
+    right: 8px;
+    height: 1px;
+    background-color: #1a1a1a; /* Garis hitam tipis di bawah menu aktif */
+}
+
+/* 1. Wadah Utama Marquee */
+.marquee-wrapper {
+    background-color: #fcfbf7; /* Warna krem sesuai tema web */
+    display: flex;
+    flex-direction: column;
+    white-space: nowrap;
+    overflow: hidden;
+}
+
+/* 2. Jalur Track Teks */
+.marquee-track {
+    display: flex;
+    width: max-content;
+}
+
+/* 3. Pengaturan Huruf (Besar, Tebal, & Khas Editorial) */
+.marquee-content {
+    font-family: 'Playfair Display', serif; /* Font serif ala Isa De Burgh */
+    font-size: 5vw; /* Ukuran huruf raksasa mengikuti lebar layar */
+    font-weight: 800; /* Super tebal biar makin tegak dan estetik */
+    text-transform: uppercase;
+    letter-spacing: -2px; /* Jarak antar huruf agak rapat biar padat */
+    padding-right: 2rem; /* Jarak spasi antar kalimat */
+    color: #1a1a1a;
+}
+
+/* 4. Animasi Jalan Otomatis (Autoplay) */
+.marquee-left {
+    animation: jalanKiri 25s linear infinite; /* Kecepatan jalan ke kiri (25 detik) */
+}
+
+.marquee-right {
+    animation: jalanKanan 25s linear infinite; /* Kecepatan jalan ke kanan (25 detik) */
+}
+
+/* 5. Rumus Pergerakan Animasi (Looping Tanpa Putus) */
+@keyframes jalanKiri {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+}
+
+@keyframes jalanKanan {
+    0% { transform: translateX(-50%); }
+    100% { transform: translateX(0); }
+}
+
+.giant-footer-text {
+    font-family: 'Syne', sans-serif;
+    font-size: 16vw; /* Ukuran teks otomatis membesar mengikuti lebar layar monitor */
+    font-weight: 800; /* Tebal maksimal khas desain agensi modern */
+    line-height: 0.8; /* Mepet ke bawah biar tidak menyisakan ruang kosong aneh */
+    letter-spacing: -6px; /* Hurufnya dirapatkan sedikit agar kesannya kokoh seperti logo */
+    color: #1a1a1a;
+    text-transform: uppercase;
+    user-select: none; /* Biar teks tidak sengaja terblok biru saat user melakukan scroll */
+    margin-bottom: -10px;
+    padding: 0;
+}
+
+/* Pengaturan khusus biar tampilan di layar HP/Smartphone tetap rapi dan tidak pecah */
+@media (max-width: 768px) {
+    .giant-footer-text {
+        font-size: 18vw;
+        letter-spacing: -3px;
+    }
+}
+
+/* ==========================================
+   WAIFU FRAME & ANIMATION (FIXED HOVER)
+   ========================================== */
+
+/* 1. Bingkai yang bergerak naik-turun otomatis */
+.waifu-frame {
+  position: relative;
+  padding: 0; /* Diubah jadi 0 agar tidak memakan ruang kosong */
+  background: none !important; /* Hapus warna latar krem */
+  border: none !important;     /* Hapus garis kotak tipis */
+  overflow: visible;           /* Biar pas membesar tidak terpotong */
+  
+  /* Animasi naik turun otomatis tetap berjalan di sini */
+  animation: floatingWaifu 4s ease-in-out infinite;
+}
+
+/* 2. Gambar waifu dasar */
+.waifu-img {
+  max-height: 400px;
+  width: auto;
+  object-fit: contain;
+  cursor: pointer;
+  /* Transisi pop-up saat hover */
+  transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+/* 3. Efek HOVER khusus untuk Gambar Waifu */
+.waifu-img:hover {
+  transform: scale(1.15) rotate(6deg); /* Sedikit saya naikkan scale-nya biar makin kelihatan memantul */
+}
+
+/* 4. Animasi Mengambang (Idle) */
+@keyframes floatingWaifu {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-15px); } /* Naik sedikit lebih tinggi biar pas */
+  100% { transform: translateY(0px); }
+}
+
+/* Responsif Layar HP */
+@media (max-width: 768px) {
+  .waifu-frame { 
+    margin-top: 2rem; 
+  }
+  .waifu-img { 
+    max-height: 280px; 
+  }
+}
